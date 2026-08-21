@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Your Company Name",
-  description: "Your company description",
+  title: "Rockwheels Limited",
+  description: "Rockwheels Limited is a Nigerian consultancy providing QHSES, business solutions, training, project management, and capacity development services, helping organisations manage risk, improve performance, and achieve sustainable growth.",
 };
 
 export default function RootLayout({
