@@ -18,68 +18,88 @@ interface TeamMember {
     description: string;
     expertise?: string[];
     category: "leadership" | "advisory";
+    socialLinks?: {
+        linkedin?: string;
+        facebook?: string;
+    };
 }
 
 const teamMembers: TeamMember[] = [
     {
         id: 1,
         name: "Olusegun E. Olaniyi",
-        position: "Founder, CEO & MBoD",
+        position: "Founder/Managing Director",
         image: "/images/team/1.jpg",
         fullName: "Olusegun E. Olaniyi",
         category: "leadership",
         description:
             "Founder and CEO of Rockwheels Limited, is a distinguished QHSES professional and accomplished business strategist. With a proven track record, he navigates seamlessly through quality, health, safety, environment, and sustainability intersections. Olusegun, a strategic leader, blends expertise in risk management, business strategy, and environmental sustainability to propel Rockwheels Limited to unparalleled success. His commitment to excellence is evident in pioneering initiatives, ensuring operational integrity, and fostering a culture of innovation.",
         expertise: ["QHSES", "Risk Management", "Business Strategy", "Sustainability"],
+        socialLinks: {
+            linkedin: "https://www.linkedin.com/in/olusegunolaniyi/",
+            facebook: "https://www.facebook.com/olusegun.olaniyi/",
+        },
     },
     {
         id: 2,
-        name: "Akpa, Solomon",
-        position: "Member Board of Directors (MBoD)",
-        image: "/images/team/akpa-solomon.jpg",
-        fullName: "Akpa, Solomon",
-        category: "leadership",
-        description:
-            "Solomon Akpa is a dedicated professional with expertise in Asset Management, distinguished for seamless operations and exceptional QHSES (Quality, Health, Safety, Environment, and Security) standards. A versatile talent excelling in Software development, crafting innovative digital solutions, and a savvy graphic designer, seamlessly blending creativity with functionality. Proven track record in optimizing processes and elevating visual identities. Committed to delivering excellence across diverse domains, ensuring holistic proficiency in facility operations, and crafting visually compelling digital experiences.",
-        expertise: ["Asset Management", "Software Development", "Graphic Design", "QHSES"],
-    },
-    {
-        id: 3,
         name: "Idahosa Osamhanze",
-        position: "Advisory Board Member",
+        position: "Chairman, Board of Directors (BoD)",
         image: "/images/team/idahosa-osamhanze.jpg",
         fullName: "Osamhanze Akugbe Idahosa",
         category: "advisory",
         description:
             "I am Osamhanze Akugbe Idahosa, a Director at the Africa Development Studies Centre, specializing in capacity building and policy research. I am also the Vice President of Femy Walsh Limited, owning Souq News Television and Walsh Radio. With over two decades of experience, I've conducted training for public and private sectors globally. My expertise includes leadership, management, public policy, change management, procurement, and supply chain management. I hold a diverse educational background, including a Ph.D. in Biblical Studies. Recognized for strong analytical, communication, and leadership skills, I am well-regarded in my field. Married with two sons.",
         expertise: ["Capacity Building", "Policy Research", "Leadership", "Change Management"],
+        socialLinks: {
+            linkedin: "https://www.linkedin.com/in/idahosaosamhanze/",
+            facebook: "https://www.facebook.com/idahosa.osamhanze/",
+        },
     },
     {
-        id: 4,
-        name: "Jefferson J. Aku",
-        position: "Advisory Board Member",
-        image: "/images/team/jefferson-japheth-aku.jpg",
-        fullName: "Jefferson Japheth Aku",
-        category: "advisory",
+        id: 3,
+        name: "Akpa, Solomon",
+        position: "Executive Director, Operations",
+        image: "/images/team/akpa-solomon.jpg",
+        fullName: "Akpa, Solomon",
+        category: "leadership",
         description:
-            "Jefferson Japheth Aku is a Nigerian Media Entrepreneur, Business Development Professional and the founder and CEO of Condat Mobile, who calls Himself A Mobile Solution.",
-        expertise: ["Media Entrepreneurship", "Business Development", "Mobile Solutions"],
+            "Solomon Akpa is a dedicated professional with expertise in Asset Management, distinguished for seamless operations and exceptional QHSES (Quality, Health, Safety, Environment, and Security) standards. A versatile talent excelling in Software development, crafting innovative digital solutions, and a savvy graphic designer, seamlessly blending creativity with functionality. Proven track record in optimizing processes and elevating visual identities. Committed to delivering excellence across diverse domains, ensuring holistic proficiency in facility operations, and crafting visually compelling digital experiences.",
+        expertise: ["Asset Management", "Software Development", "Graphic Design", "QHSES"],
+        socialLinks: {
+            linkedin: "https://www.linkedin.com/in/solomonakpas/",
+            facebook: "https://www.facebook.com/solomon.akpa/",
+        },
     },
-    {
-        id: 5,
-        name: "Precious N. Abonyi",
-        position: "Advisory Board Member",
-        image: "/images/team/precious.jpg",
-        fullName: "Precious Nkiruka Abonyi",
-        category: "advisory",
-        description:
-            "Precious Nkiruka Abonyi is a dedicated and hardworking lady who is passionate about learning, administration, event creation, growth and organisation. She is known for her strong work ethic and commitment to excellence in all her endeavors. A political and leadership enthusiast having served in different establishment and places. She's currently working as a lecturer at a Private Business Monotechnic. She also loves gymnastics activities. Precious is also a kind and compassionate person, always willing to lend a helping hand to those in need.",
-        expertise: ["Administration", "Event Creation", "Leadership", "Education"],
-    },
+    // {
+    //     id: 4,
+    //     name: "Jefferson J. Aku",
+    //     position: "Advisory Board Member",
+    //     image: "/images/team/jefferson-japheth-aku.jpg",
+    //     fullName: "Jefferson Japheth Aku",
+    //     category: "advisory",
+    //     description:
+    //         "Jefferson Japheth Aku is a Nigerian Media Entrepreneur, Business Development Professional and the founder and CEO of Condat Mobile, who calls Himself A Mobile Solution.",
+    //     expertise: ["Media Entrepreneurship", "Business Development", "Mobile Solutions"],
+    //     socialLinks: {
+    //         linkedin: "https://www.linkedin.com/in/jeffersonjaphethaku/",
+    //         facebook: "https://www.facebook.com/jefferson.japheth.aku/",
+    //     },
+    // },
+    // {
+    //     id: 5,
+    //     name: "Precious N. Abonyi",
+    //     position: "Advisory Board Member",
+    //     image: "/images/team/precious.jpg",
+    //     fullName: "Precious Nkiruka Abonyi",
+    //     category: "advisory",
+    //     description:
+    //         "Precious Nkiruka Abonyi is a dedicated and hardworking lady who is passionate about learning, administration, event creation, growth and organisation. She is known for her strong work ethic and commitment to excellence in all her endeavors. A political and leadership enthusiast having served in different establishment and places. She's currently working as a lecturer at a Private Business Monotechnic. She also loves gymnastics activities. Precious is also a kind and compassionate person, always willing to lend a helping hand to those in need.",
+    //     expertise: ["Administration", "Event Creation", "Leadership", "Education"],
+    // },
     {
         id: 6,
         name: "Israel A. Akinfemiwa",
-        position: "Advisory Board Member",
+        position: "Executive Director, Personnel Management",
         image: "/images/team/israel-akinfemiwa.jpg",
         fullName: "Israel Adeyemi Akinfemiwa",
         category: "advisory",
@@ -87,32 +107,32 @@ const teamMembers: TeamMember[] = [
             "Israel Adeyemi Akinfemiwa has evolved into a highly competent management professional, demonstrating a successful track record in overseeing and contributing to progressive organizations. His profile encompasses robust technical and managerial expertise, coupled with exceptional interpersonal skills. As a seasoned Human Resources personnel, he brings extensive experience in diverse sectors such as media, telecommunications, and industrial labor.",
         expertise: ["Human Resources", "Management", "Media", "Telecommunications"],
     },
-    {
-        id: 7,
-        name: "Adepoju J. Oludele",
-        position: "Advisory Board Member",
-        image: "/images/team/adepoju-joshua-oludele2.jpg",
-        fullName: "Adepoju Joshua Oludele",
-        category: "advisory",
-        description:
-            "Adepoju Joshua Oludele is a dedicated and results-driven Accountant with a proven track record in financial management. CEO of DaintyCrown Pastries, concurrently serving as the Accountant at Christ Anglican Schools. Demonstrates expertise in optimizing financial processes, ensuring accuracy, and fostering fiscal responsibility. Adept at strategic financial planning, budgeting, and maintaining compliance with accounting standards.",
-        expertise: ["Financial Management", "Accounting", "Strategic Planning", "Budgeting"],
-    },
-    {
-        id: 8,
-        name: "Adewunmi V. Abel",
-        position: "Advisory Board Member",
-        image: "/images/team/adewunmi-victoria-abel.jpg",
-        fullName: "Adewunmi Victoria Abel",
-        category: "advisory",
-        description:
-            "Adewunmi Victoria Abel - A highly organized and performance driven Human Resources Personnel with demonstrated ability to deliver optimal service and value. A proven leader dedicated to promoting efficient business operations and high productivity in business environments.",
-        expertise: ["Human Resources", "Performance Management", "Business Operations"],
-    },
+    // {
+    //     id: 7,
+    //     name: "Adepoju J. Oludele",
+    //     position: "Advisory Board Member",
+    //     image: "/images/team/adepoju-joshua-oludele2.jpg",
+    //     fullName: "Adepoju Joshua Oludele",
+    //     category: "advisory",
+    //     description:
+    //         "Adepoju Joshua Oludele is a dedicated and results-driven Accountant with a proven track record in financial management. CEO of DaintyCrown Pastries, concurrently serving as the Accountant at Christ Anglican Schools. Demonstrates expertise in optimizing financial processes, ensuring accuracy, and fostering fiscal responsibility. Adept at strategic financial planning, budgeting, and maintaining compliance with accounting standards.",
+    //     expertise: ["Financial Management", "Accounting", "Strategic Planning", "Budgeting"],
+    // },
+    // {
+    //     id: 8,
+    //     name: "Adewunmi V. Abel",
+    //     position: "Advisory Board Member",
+    //     image: "/images/team/adewunmi-victoria-abel.jpg",
+    //     fullName: "Adewunmi Victoria Abel",
+    //     category: "advisory",
+    //     description:
+    //         "Adewunmi Victoria Abel - A highly organized and performance driven Human Resources Personnel with demonstrated ability to deliver optimal service and value. A proven leader dedicated to promoting efficient business operations and high productivity in business environments.",
+    //     expertise: ["Human Resources", "Performance Management", "Business Operations"],
+    // },
     {
         id: 9,
         name: "Joshua O. Akanbi (Esq.)",
-        position: "Advisory Board Member",
+        position: "Company Secretary",
         image: "/images/team/joshua-oladejo-akanbi.jpg",
         fullName: "Joshua Oladejo Akanbi",
         category: "advisory",
@@ -347,11 +367,14 @@ const Team = () => {
                                 )}
 
                                 <div className="flex gap-3 pt-2">
-                                    <button className="flex-1 px-4 py-2 bg-[#d4af37] text-gray-900 font-semibold rounded-lg hover:bg-[#c49b2e] transition-colors">
-                                        Contact Member
-                                    </button>
-                                    <button className="px-4 py-2 border border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-[#d4af37] hover:text-[#d4af37] transition-colors">
+                                    {/* <button className="flex-1 px-4 py-2 bg-[#d4af37] text-gray-900 font-semibold rounded-lg hover:bg-[rgb(196,155,46)] transition-colors">
+                                        Facebook
+                                    </button> */}
+                                    <button className="px-4 py-2 border border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-[#d4af37] hover:text-[#d4af37] transition-colors" onClick={() => window.open(selectedMember.socialLinks?.linkedin)}>
                                         LinkedIn
+                                    </button>
+                                    <button className="px-4 py-2 border border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-[#d4af37] hover:text-[#d4af37] transition-colors" onClick={() => window.open(selectedMember.socialLinks?.facebook)}>
+                                        Facebook
                                     </button>
                                 </div>
                             </div>

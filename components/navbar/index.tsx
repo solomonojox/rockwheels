@@ -22,26 +22,27 @@ const NAV_ITEMS: NavItem[] = [
       { label: "Business Solutions & Services", href: "/business" },
       { label: "Asset Management", href: "/facility" },
       { label: "Transport and Logistics", href: "/transport" },
-      { label: "Consultancy", href: "/qhses" },
-      { label: "Procurement and Supply", href: "/procurement" },
-      { label: "Project Management", href: "/project" },
-      { label: "General Contract", href: "/contract" },
+      { label: "Consultancy", href: "/consultancy" },
+      { label: "Procurement and Supply", href: "/procurement-supply" },
+      { label: "Project Management", href: "/project-management" },
+      { label: "General Contract", href: "/general-contract" },
     ],
   },
   { label: "Our Team", href: "/team" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
+  { label: "Gallery", href: "/gallery" },
 ];
 
-const SERVICE_ICONS: Record<string, string> = {
-  "Business Solutions & Services": "💼",
-  "Asset Management": "🏢",
-  "Transport and Logistics": "🚛",
-  "Consultancy": "📊",
-  "Procurement and Supply": "📦",
-  "Project Management": "✅",
-  "General Contract": "📋",
-};
+// const SERVICE_ICONS: Record<string, string> = {
+//   "Business Solutions & Services": "💼",
+//   "Asset Management": "🏢",
+//   "Transport and Logistics": "🚛",
+//   "Consultancy": "📊",
+//   "Procurement and Supply": "📦",
+//   "Project Management": "✅",
+//   "General Contract": "📋",
+// };
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -99,7 +100,12 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" style={{ display: "inline-flex", flexShrink: 0 }}>
-            <Image src="/images/logo.png" alt="Rockwheels" width={140} height={50} style={{ height: "auto", width: 140 }} />
+            <Image
+              src="/images/logo.png" alt="Rockwheels"
+              width={140}
+              height={140}
+              style={{ height: "auto", width: 140 }}
+            />
           </Link>
 
           {/* Desktop nav */}

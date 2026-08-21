@@ -8,10 +8,11 @@ const GOLD = "#d4af37";
 const SERVICES = [
     { label: "Business Solutions & Services", href: "/business" },
     { label: "Asset Management", href: "/facility" },
-    { label: "Consultancy", href: "/qhses" },
-    { label: "Procurement and Supply", href: "/procurement" },
-    { label: "Project Management", href: "/project" },
-    { label: "General Contract", href: "/contract" },
+    { label: "Transport and Logistics", href: "/transport" },
+    { label: "Consultancy", href: "/consultancy" },
+    { label: "Procurement and Supply", href: "/procurement-supply" },
+    { label: "Project Management", href: "/project-management" },
+    { label: "General Contract", href: "/general-contract" },
 ];
 
 const QUICK_LINKS = [
@@ -90,13 +91,19 @@ export default function Footer() {
                 margin: "0 auto",
                 paddingBottom: 48,
             }}
-            className="container"
+                className="container"
             >
 
                 {/* Brand column */}
                 <div style={{ gridColumn: "span 1" }}>
                     <Link href="/" style={{ display: "inline-block", marginBottom: 20 }}>
-                        <Image src="/images/logo.png" alt="Rockwheels Limited" style={{ width: 160, height: "auto" }} width={160} height={160} />
+                        <Image
+                            src="/images/logo.png"
+                            alt="Rockwheels Limited"
+                            style={{ width: 160, height: "auto" }}
+                            width={160}
+                            height={160}
+                        />
                     </Link>
                     <p style={{ fontSize: 13.5, color: "#999", lineHeight: 1.75, maxWidth: 240 }}>
                         Where innovation meets reliability. Building a brighter future, thread by thread.
