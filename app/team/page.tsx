@@ -27,21 +27,6 @@ interface TeamMember {
 const teamMembers: TeamMember[] = [
     {
         id: 1,
-        name: "Olusegun E. Olaniyi",
-        position: "Founder/Managing Director",
-        image: "/images/team/1.jpg",
-        fullName: "Olusegun E. Olaniyi",
-        category: "leadership",
-        description:
-            "Founder and CEO of Rockwheels Limited, is a distinguished QHSES professional and accomplished business strategist. With a proven track record, he navigates seamlessly through quality, health, safety, environment, and sustainability intersections. Olusegun, a strategic leader, blends expertise in risk management, business strategy, and environmental sustainability to propel Rockwheels Limited to unparalleled success. His commitment to excellence is evident in pioneering initiatives, ensuring operational integrity, and fostering a culture of innovation.",
-        expertise: ["QHSES", "Risk Management", "Business Strategy", "Sustainability"],
-        socialLinks: {
-            linkedin: "https://www.linkedin.com/in/olusegunolaniyi/",
-            facebook: "https://www.facebook.com/olusegun.olaniyi/",
-        },
-    },
-    {
-        id: 2,
         name: "Idahosa Osamhanze",
         position: "Chairman, Board of Directors (BoD)",
         image: "/images/team/idahosa-osamhanze.jpg",
@@ -53,6 +38,21 @@ const teamMembers: TeamMember[] = [
         socialLinks: {
             linkedin: "https://www.linkedin.com/in/idahosaosamhanze/",
             facebook: "https://www.facebook.com/idahosa.osamhanze/",
+        },
+    },
+    {
+        id: 2,
+        name: "Olusegun E. Olaniyi",
+        position: "Founder/Managing Director",
+        image: "/images/team/1.jpg",
+        fullName: "Olusegun E. Olaniyi",
+        category: "leadership",
+        description:
+            "Founder and CEO of Rockwheels Limited, is a distinguished QHSES professional and accomplished business strategist. With a proven track record, he navigates seamlessly through quality, health, safety, environment, and sustainability intersections. Olusegun, a strategic leader, blends expertise in risk management, business strategy, and environmental sustainability to propel Rockwheels Limited to unparalleled success. His commitment to excellence is evident in pioneering initiatives, ensuring operational integrity, and fostering a culture of innovation.",
+        expertise: ["QHSES", "Risk Management", "Business Strategy", "Sustainability"],
+        socialLinks: {
+            linkedin: "https://www.linkedin.com/in/olusegunolaniyi/",
+            facebook: "https://www.facebook.com/olusegun.olaniyi/",
         },
     },
     {
@@ -85,17 +85,7 @@ const teamMembers: TeamMember[] = [
     //         facebook: "https://www.facebook.com/jefferson.japheth.aku/",
     //     },
     // },
-    // {
-    //     id: 5,
-    //     name: "Precious N. Abonyi",
-    //     position: "Advisory Board Member",
-    //     image: "/images/team/precious.jpg",
-    //     fullName: "Precious Nkiruka Abonyi",
-    //     category: "advisory",
-    //     description:
-    //         "Precious Nkiruka Abonyi is a dedicated and hardworking lady who is passionate about learning, administration, event creation, growth and organisation. She is known for her strong work ethic and commitment to excellence in all her endeavors. A political and leadership enthusiast having served in different establishment and places. She's currently working as a lecturer at a Private Business Monotechnic. She also loves gymnastics activities. Precious is also a kind and compassionate person, always willing to lend a helping hand to those in need.",
-    //     expertise: ["Administration", "Event Creation", "Leadership", "Education"],
-    // },
+
     {
         id: 6,
         name: "Israel A. Akinfemiwa",
@@ -118,17 +108,7 @@ const teamMembers: TeamMember[] = [
     //         "Adepoju Joshua Oludele is a dedicated and results-driven Accountant with a proven track record in financial management. CEO of DaintyCrown Pastries, concurrently serving as the Accountant at Christ Anglican Schools. Demonstrates expertise in optimizing financial processes, ensuring accuracy, and fostering fiscal responsibility. Adept at strategic financial planning, budgeting, and maintaining compliance with accounting standards.",
     //     expertise: ["Financial Management", "Accounting", "Strategic Planning", "Budgeting"],
     // },
-    // {
-    //     id: 8,
-    //     name: "Adewunmi V. Abel",
-    //     position: "Advisory Board Member",
-    //     image: "/images/team/adewunmi-victoria-abel.jpg",
-    //     fullName: "Adewunmi Victoria Abel",
-    //     category: "advisory",
-    //     description:
-    //         "Adewunmi Victoria Abel - A highly organized and performance driven Human Resources Personnel with demonstrated ability to deliver optimal service and value. A proven leader dedicated to promoting efficient business operations and high productivity in business environments.",
-    //     expertise: ["Human Resources", "Performance Management", "Business Operations"],
-    // },
+    
     {
         id: 9,
         name: "Joshua O. Akanbi (Esq.)",
@@ -139,6 +119,32 @@ const teamMembers: TeamMember[] = [
         description:
             "Joshua Oladejo Akanbi is a seasoned lawyer with a decade of expertise in civil litigation, contract review, and dispute resolution. With a proven track record, he brings along a wealth of experience in legal matters. He can navigate legal complexities, ensuring comprehensive and effective solutions. Joshua's dedication and proficiency for all legal needs, backed by a decade of excellence in the intricate domains of civil litigation, contract scrutiny, and dispute resolution stands him out as an invaluable asset to any organization.",
         expertise: ["Civil Litigation", "Contract Review", "Dispute Resolution", "Legal Advisory"],
+    },
+    {
+        id: 5,
+        name: "Precious N. Abonyi",
+        position: "Advisory Board Member",
+        image: "/images/team/precious.jpg",
+        fullName: "Precious Nkiruka Abonyi",
+        category: "advisory",
+        description:
+            "Precious Nkiruka Abonyi is a dedicated and hardworking lady who is passionate about learning, administration, event creation, growth and organisation. She is known for her strong work ethic and commitment to excellence in all her endeavors. A political and leadership enthusiast having served in different establishment and places. She's currently working as a lecturer at a Private Business Monotechnic. She also loves gymnastics activities. Precious is also a kind and compassionate person, always willing to lend a helping hand to those in need.",
+        expertise: ["Administration", "Event Creation", "Leadership", "Education"],
+    },
+    {
+        id: 8,
+        name: "Adewunmi V. Abel",
+        position: "Advisory Board Member",
+        image: "/images/team/adewunmi-victoria-abel.jpg",
+        fullName: "Adewunmi Victoria Abel",
+        category: "advisory",
+        description:
+            "Adewunmi Victoria Abel - A highly organized and performance driven Human Resources Personnel with demonstrated ability to deliver optimal service and value. A proven leader dedicated to promoting efficient business operations and high productivity in business environments.",
+        expertise: ["Human Resources", "Performance Management", "Business Operations"],
+        socialLinks: {
+            linkedin: "#",
+            facebook: "#",
+        },
     },
 ];
 
@@ -166,7 +172,7 @@ const Team = () => {
                 >
                     <div className="absolute inset-0 bg-black/60" />
                 </div>
-                
+
                 <div className="relative z-10 text-center px-4">
                     <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 animate-fade-in-up">
                         LEADERSHIP
